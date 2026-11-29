@@ -67,9 +67,10 @@ def query(
 
 
 @app.get("/stats")
-def stats():
+def stats(
+    authenticated_role: str = Depends(get_authenticated_role),
+):
     return engine.stats()
-
 
 @app.get("/")
 def root():

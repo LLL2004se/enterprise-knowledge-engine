@@ -1,9 +1,8 @@
 from pydantic import BaseModel, Field
-from typing import Literal
+
 
 class QueryRequest(BaseModel):
     question: str = Field(min_length=5, max_length=1200, pattern=r".*\S.*")
-    role: Literal["engineer", "manager"] = "engineer"
     top_k: int = Field(default=5, ge=1, le=10)
     use_graph: bool = True
 

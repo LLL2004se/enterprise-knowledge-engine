@@ -89,14 +89,28 @@ def test_query_exposes_graph_provenance():
     assert all("relation" in edge and "source" in edge and "target" in edge for edge in result["graph_evidence"])
 
 
-def test_graph_traversal_respects_role_permissions():
+def test_graph_traversal_blocks_manager_only_provenance_for_engineers():
     engine = KnowledgeEngine()
-    engineer_paths, _, engineer_edges = engine._graph_expand("SVC-002", "engineer")
-    manager_paths, _, manager_edges = engine._graph_expand("SVC-002", "manager")
-    assert len(manager_edges) >= len(engineer_edges)
 
+    engine.graph.add_edge(
+        "SVC-002",
+        "MANAGER-ONLY-TEST-NODE",
+        relation="REQUIRES_APPROVAL",
+        provenance="leadership_001",
+    )
 
+    _, _, engineer_edges = engine._graph_expand("SVC-002", "engineer")
+    _, _, manager_edges = engine._graph_expand("SVC-002", "manager")
 
+    assert not any(
+        edge.get("provenance") == "leadership_001"
+        for edge in engineer_edges
+    )
+
+    assert any(
+        edge.get("provenance") == "leadership_001"
+        for edge in manager_edges
+    )
 def test_cross_encoder_reranks_hybrid_candidates():
     engine = KnowledgeEngine()
 
