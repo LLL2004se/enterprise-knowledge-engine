@@ -516,4 +516,4 @@ Built as an AI engineering portfolio project demonstrating retrieval systems, Gr
 ## 15 Application Screenshots
 
 Screenshots of the Enterprise Knowledge Intelligence Engine will be added here.
-![Application Interface](screenshots/project 1.png)
+![Application Interface](screenshots/project1.png)
