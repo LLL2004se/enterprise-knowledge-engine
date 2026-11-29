@@ -1,5 +1,8 @@
 # Enterprise Knowledge Intelligence Engine
 
+
+![Python Tests](https://github.com/LLL2004se/enterprise-knowledge-engine/actions/workflows/tests.yml/badge.svg)
+
 An access-aware enterprise knowledge assistant built with **FastAPI, hybrid retrieval, and GraphRAG**. It answers questions over a synthetic enterprise knowledge base, retrieves supporting evidence, enforces role-based document access, and provides explainable retrieval provenance.
 
 ## 1. Project Overview
