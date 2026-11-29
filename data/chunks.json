@@ -1,0 +1,962 @@
+[
+  {
+    "document_id": "incident_001",
+    "title": "Incident INC-1001: dependency degradation",
+    "text": "# Incident INC-1001: dependency degradation Incident ID: INC-1001. Affected services: SVC-002 and SVC-001. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_001_c0"
+  },
+  {
+    "document_id": "incident_002",
+    "title": "Incident INC-1002: dependency degradation",
+    "text": "# Incident INC-1002: dependency degradation Incident ID: INC-1002. Affected services: SVC-003 and SVC-006. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_002_c0"
+  },
+  {
+    "document_id": "incident_003",
+    "title": "Incident INC-1003: dependency degradation",
+    "text": "# Incident INC-1003: dependency degradation Incident ID: INC-1003. Affected services: SVC-013 and SVC-023. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_003_c0"
+  },
+  {
+    "document_id": "incident_004",
+    "title": "Incident INC-1004: dependency degradation",
+    "text": "# Incident INC-1004: dependency degradation Incident ID: INC-1004. Affected services: SVC-007 and SVC-008. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_004_c0"
+  },
+  {
+    "document_id": "incident_005",
+    "title": "Incident INC-1005: dependency degradation",
+    "text": "# Incident INC-1005: dependency degradation Incident ID: INC-1005. Affected services: SVC-009 and SVC-024. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_005_c0"
+  },
+  {
+    "document_id": "incident_006",
+    "title": "Incident INC-1006: dependency degradation",
+    "text": "# Incident INC-1006: dependency degradation Incident ID: INC-1006. Affected services: SVC-010 and SVC-005. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_006_c0"
+  },
+  {
+    "document_id": "incident_007",
+    "title": "Incident INC-1007: dependency degradation",
+    "text": "# Incident INC-1007: dependency degradation Incident ID: INC-1007. Affected services: SVC-002 and SVC-001. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_007_c0"
+  },
+  {
+    "document_id": "incident_008",
+    "title": "Incident INC-1008: dependency degradation",
+    "text": "# Incident INC-1008: dependency degradation Incident ID: INC-1008. Affected services: SVC-003 and SVC-006. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_008_c0"
+  },
+  {
+    "document_id": "incident_009",
+    "title": "Incident INC-1009: dependency degradation",
+    "text": "# Incident INC-1009: dependency degradation Incident ID: INC-1009. Affected services: SVC-013 and SVC-023. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_009_c0"
+  },
+  {
+    "document_id": "incident_010",
+    "title": "Incident INC-1010: dependency degradation",
+    "text": "# Incident INC-1010: dependency degradation Incident ID: INC-1010. Affected services: SVC-007 and SVC-008. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_010_c0"
+  },
+  {
+    "document_id": "incident_011",
+    "title": "Incident INC-1011: dependency degradation",
+    "text": "# Incident INC-1011: dependency degradation Incident ID: INC-1011. Affected services: SVC-009 and SVC-024. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_011_c0"
+  },
+  {
+    "document_id": "incident_012",
+    "title": "Incident INC-1012: dependency degradation",
+    "text": "# Incident INC-1012: dependency degradation Incident ID: INC-1012. Affected services: SVC-010 and SVC-005. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_012_c0"
+  },
+  {
+    "document_id": "incident_013",
+    "title": "Incident INC-1013: dependency degradation",
+    "text": "# Incident INC-1013: dependency degradation Incident ID: INC-1013. Affected services: SVC-002 and SVC-001. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_013_c0"
+  },
+  {
+    "document_id": "incident_014",
+    "title": "Incident INC-1014: dependency degradation",
+    "text": "# Incident INC-1014: dependency degradation Incident ID: INC-1014. Affected services: SVC-003 and SVC-006. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_014_c0"
+  },
+  {
+    "document_id": "incident_015",
+    "title": "Incident INC-1015: dependency degradation",
+    "text": "# Incident INC-1015: dependency degradation Incident ID: INC-1015. Affected services: SVC-013 and SVC-023. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_015_c0"
+  },
+  {
+    "document_id": "incident_016",
+    "title": "Incident INC-1016: dependency degradation",
+    "text": "# Incident INC-1016: dependency degradation Incident ID: INC-1016. Affected services: SVC-007 and SVC-008. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_016_c0"
+  },
+  {
+    "document_id": "incident_017",
+    "title": "Incident INC-1017: dependency degradation",
+    "text": "# Incident INC-1017: dependency degradation Incident ID: INC-1017. Affected services: SVC-009 and SVC-024. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_017_c0"
+  },
+  {
+    "document_id": "incident_018",
+    "title": "Incident INC-1018: dependency degradation",
+    "text": "# Incident INC-1018: dependency degradation Incident ID: INC-1018. Affected services: SVC-010 and SVC-005. A dependency timeout increased request failures. The primary service owner must coordinate mitigation with the dependency owner before resuming deployment. First response: stop progressive rollout, compare traces and error budgets, and restore the last known-good version if the dependency remains unhealthy. Resolution requires a green synthetic check, stable p95 latency for fifteen minutes, and a post-incident review. The incident commander records timeline, customer impact and follow-up actions.",
+    "access": "engineer",
+    "source_type": "incident",
+    "chunk_id": "incident_018_c0"
+  },
+  {
+    "document_id": "leadership_001",
+    "title": "Leadership policy note 01",
+    "text": "# Leadership policy note 01 Restricted manager guidance 01: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_001_c0"
+  },
+  {
+    "document_id": "leadership_002",
+    "title": "Leadership policy note 02",
+    "text": "# Leadership policy note 02 Restricted manager guidance 02: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_002_c0"
+  },
+  {
+    "document_id": "leadership_003",
+    "title": "Leadership policy note 03",
+    "text": "# Leadership policy note 03 Restricted manager guidance 03: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_003_c0"
+  },
+  {
+    "document_id": "leadership_004",
+    "title": "Leadership policy note 04",
+    "text": "# Leadership policy note 04 Restricted manager guidance 04: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_004_c0"
+  },
+  {
+    "document_id": "leadership_005",
+    "title": "Leadership policy note 05",
+    "text": "# Leadership policy note 05 Restricted manager guidance 05: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_005_c0"
+  },
+  {
+    "document_id": "leadership_006",
+    "title": "Leadership policy note 06",
+    "text": "# Leadership policy note 06 Restricted manager guidance 06: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_006_c0"
+  },
+  {
+    "document_id": "leadership_007",
+    "title": "Leadership policy note 07",
+    "text": "# Leadership policy note 07 Restricted manager guidance 07: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_007_c0"
+  },
+  {
+    "document_id": "leadership_008",
+    "title": "Leadership policy note 08",
+    "text": "# Leadership policy note 08 Restricted manager guidance 08: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_008_c0"
+  },
+  {
+    "document_id": "leadership_009",
+    "title": "Leadership policy note 09",
+    "text": "# Leadership policy note 09 Restricted manager guidance 09: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_009_c0"
+  },
+  {
+    "document_id": "leadership_010",
+    "title": "Leadership policy note 10",
+    "text": "# Leadership policy note 10 Restricted manager guidance 10: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_010_c0"
+  },
+  {
+    "document_id": "leadership_011",
+    "title": "Leadership policy note 11",
+    "text": "# Leadership policy note 11 Restricted manager guidance 11: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_011_c0"
+  },
+  {
+    "document_id": "leadership_012",
+    "title": "Leadership policy note 12",
+    "text": "# Leadership policy note 12 Restricted manager guidance 12: release exceptions involving customer data, payment authorization or identity controls require written approval from the accountable service owner and the Risk and Trust team. A manager may review business impact and approve a scheduled maintenance window, but cannot override authentication, authorization, audit or fraud safeguards. Record approval reference and expiry. This document is visible only to the manager role.",
+    "access": "manager",
+    "source_type": "policy",
+    "chunk_id": "leadership_012_c0"
+  },
+  {
+    "document_id": "ops_001",
+    "title": "Identity Gateway: release checklist",
+    "text": "# Identity Gateway: release checklist This operational note covers the release checklist for Identity Gateway (SVC-001), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_001_c0"
+  },
+  {
+    "document_id": "ops_002",
+    "title": "Payment Orchestrator: rollback procedure",
+    "text": "# Payment Orchestrator: rollback procedure This operational note covers the rollback procedure for Payment Orchestrator (SVC-002), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_002_c0"
+  },
+  {
+    "document_id": "ops_003",
+    "title": "Order Manager: on-call handoff",
+    "text": "# Order Manager: on-call handoff This operational note covers the on-call handoff for Order Manager (SVC-003), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_003_c0"
+  },
+  {
+    "document_id": "ops_004",
+    "title": "Cart Service: SLO and alert thresholds",
+    "text": "# Cart Service: SLO and alert thresholds This operational note covers the SLO and alert thresholds for Cart Service (SVC-004), owned by Shopping Experience (TEAM-03). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_004_c0"
+  },
+  {
+    "document_id": "ops_005",
+    "title": "Catalog API: dependency change policy",
+    "text": "# Catalog API: dependency change policy This operational note covers the dependency change policy for Catalog API (SVC-005), owned by Shopping Experience (TEAM-03). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_005_c0"
+  },
+  {
+    "document_id": "ops_006",
+    "title": "Inventory Ledger: incident communication",
+    "text": "# Inventory Ledger: incident communication This operational note covers the incident communication for Inventory Ledger (SVC-006), owned by Supply Systems (TEAM-04). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_006_c0"
+  },
+  {
+    "document_id": "ops_007",
+    "title": "Shipping Coordinator: release checklist",
+    "text": "# Shipping Coordinator: release checklist This operational note covers the release checklist for Shipping Coordinator (SVC-007), owned by Supply Systems (TEAM-04). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_007_c0"
+  },
+  {
+    "document_id": "ops_008",
+    "title": "Notification Hub: rollback procedure",
+    "text": "# Notification Hub: rollback procedure This operational note covers the rollback procedure for Notification Hub (SVC-008), owned by Customer Communications (TEAM-05). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_008_c0"
+  },
+  {
+    "document_id": "ops_009",
+    "title": "Customer Profile: on-call handoff",
+    "text": "# Customer Profile: on-call handoff This operational note covers the on-call handoff for Customer Profile (SVC-009), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_009_c0"
+  },
+  {
+    "document_id": "ops_010",
+    "title": "Search Gateway: SLO and alert thresholds",
+    "text": "# Search Gateway: SLO and alert thresholds This operational note covers the SLO and alert thresholds for Search Gateway (SVC-010), owned by Shopping Experience (TEAM-03). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_010_c0"
+  },
+  {
+    "document_id": "ops_011",
+    "title": "Pricing Engine: dependency change policy",
+    "text": "# Pricing Engine: dependency change policy This operational note covers the dependency change policy for Pricing Engine (SVC-011), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_011_c0"
+  },
+  {
+    "document_id": "ops_012",
+    "title": "Tax Calculator: incident communication",
+    "text": "# Tax Calculator: incident communication This operational note covers the incident communication for Tax Calculator (SVC-012), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_012_c0"
+  },
+  {
+    "document_id": "ops_013",
+    "title": "Fraud Scorer: release checklist",
+    "text": "# Fraud Scorer: release checklist This operational note covers the release checklist for Fraud Scorer (SVC-013), owned by Risk and Trust (TEAM-06). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_013_c0"
+  },
+  {
+    "document_id": "ops_014",
+    "title": "Returns Portal: rollback procedure",
+    "text": "# Returns Portal: rollback procedure This operational note covers the rollback procedure for Returns Portal (SVC-014), owned by Supply Systems (TEAM-04). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_014_c0"
+  },
+  {
+    "document_id": "ops_015",
+    "title": "Analytics Collector: on-call handoff",
+    "text": "# Analytics Collector: on-call handoff This operational note covers the on-call handoff for Analytics Collector (SVC-015), owned by Customer Communications (TEAM-05). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_015_c0"
+  },
+  {
+    "document_id": "ops_016",
+    "title": "Media Processor: SLO and alert thresholds",
+    "text": "# Media Processor: SLO and alert thresholds This operational note covers the SLO and alert thresholds for Media Processor (SVC-016), owned by Shopping Experience (TEAM-03). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_016_c0"
+  },
+  {
+    "document_id": "ops_017",
+    "title": "API Edge: dependency change policy",
+    "text": "# API Edge: dependency change policy This operational note covers the dependency change policy for API Edge (SVC-017), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_017_c0"
+  },
+  {
+    "document_id": "ops_018",
+    "title": "Feature Flagger: incident communication",
+    "text": "# Feature Flagger: incident communication This operational note covers the incident communication for Feature Flagger (SVC-018), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_018_c0"
+  },
+  {
+    "document_id": "ops_019",
+    "title": "Email Dispatcher: release checklist",
+    "text": "# Email Dispatcher: release checklist This operational note covers the release checklist for Email Dispatcher (SVC-019), owned by Customer Communications (TEAM-05). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_019_c0"
+  },
+  {
+    "document_id": "ops_020",
+    "title": "Warehouse Adapter: rollback procedure",
+    "text": "# Warehouse Adapter: rollback procedure This operational note covers the rollback procedure for Warehouse Adapter (SVC-020), owned by Supply Systems (TEAM-04). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_020_c0"
+  },
+  {
+    "document_id": "ops_021",
+    "title": "Subscription Manager: on-call handoff",
+    "text": "# Subscription Manager: on-call handoff This operational note covers the on-call handoff for Subscription Manager (SVC-021), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_021_c0"
+  },
+  {
+    "document_id": "ops_022",
+    "title": "Audit Stream: SLO and alert thresholds",
+    "text": "# Audit Stream: SLO and alert thresholds This operational note covers the SLO and alert thresholds for Audit Stream (SVC-022), owned by Risk and Trust (TEAM-06). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_022_c0"
+  },
+  {
+    "document_id": "ops_023",
+    "title": "Risk Rules: dependency change policy",
+    "text": "# Risk Rules: dependency change policy This operational note covers the dependency change policy for Risk Rules (SVC-023), owned by Risk and Trust (TEAM-06). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_023_c0"
+  },
+  {
+    "document_id": "ops_024",
+    "title": "Session Store: incident communication",
+    "text": "# Session Store: incident communication This operational note covers the incident communication for Session Store (SVC-024), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_024_c0"
+  },
+  {
+    "document_id": "ops_025",
+    "title": "Identity Gateway: release checklist",
+    "text": "# Identity Gateway: release checklist This operational note covers the release checklist for Identity Gateway (SVC-001), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_025_c0"
+  },
+  {
+    "document_id": "ops_026",
+    "title": "Payment Orchestrator: rollback procedure",
+    "text": "# Payment Orchestrator: rollback procedure This operational note covers the rollback procedure for Payment Orchestrator (SVC-002), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_026_c0"
+  },
+  {
+    "document_id": "ops_027",
+    "title": "Order Manager: on-call handoff",
+    "text": "# Order Manager: on-call handoff This operational note covers the on-call handoff for Order Manager (SVC-003), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_027_c0"
+  },
+  {
+    "document_id": "ops_028",
+    "title": "Cart Service: SLO and alert thresholds",
+    "text": "# Cart Service: SLO and alert thresholds This operational note covers the SLO and alert thresholds for Cart Service (SVC-004), owned by Shopping Experience (TEAM-03). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_028_c0"
+  },
+  {
+    "document_id": "ops_029",
+    "title": "Catalog API: dependency change policy",
+    "text": "# Catalog API: dependency change policy This operational note covers the dependency change policy for Catalog API (SVC-005), owned by Shopping Experience (TEAM-03). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_029_c0"
+  },
+  {
+    "document_id": "ops_030",
+    "title": "Inventory Ledger: incident communication",
+    "text": "# Inventory Ledger: incident communication This operational note covers the incident communication for Inventory Ledger (SVC-006), owned by Supply Systems (TEAM-04). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_030_c0"
+  },
+  {
+    "document_id": "ops_031",
+    "title": "Shipping Coordinator: release checklist",
+    "text": "# Shipping Coordinator: release checklist This operational note covers the release checklist for Shipping Coordinator (SVC-007), owned by Supply Systems (TEAM-04). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_031_c0"
+  },
+  {
+    "document_id": "ops_032",
+    "title": "Notification Hub: rollback procedure",
+    "text": "# Notification Hub: rollback procedure This operational note covers the rollback procedure for Notification Hub (SVC-008), owned by Customer Communications (TEAM-05). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_032_c0"
+  },
+  {
+    "document_id": "ops_033",
+    "title": "Customer Profile: on-call handoff",
+    "text": "# Customer Profile: on-call handoff This operational note covers the on-call handoff for Customer Profile (SVC-009), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_033_c0"
+  },
+  {
+    "document_id": "ops_034",
+    "title": "Search Gateway: SLO and alert thresholds",
+    "text": "# Search Gateway: SLO and alert thresholds This operational note covers the SLO and alert thresholds for Search Gateway (SVC-010), owned by Shopping Experience (TEAM-03). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_034_c0"
+  },
+  {
+    "document_id": "ops_035",
+    "title": "Pricing Engine: dependency change policy",
+    "text": "# Pricing Engine: dependency change policy This operational note covers the dependency change policy for Pricing Engine (SVC-011), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_035_c0"
+  },
+  {
+    "document_id": "ops_036",
+    "title": "Tax Calculator: incident communication",
+    "text": "# Tax Calculator: incident communication This operational note covers the incident communication for Tax Calculator (SVC-012), owned by Commerce Core (TEAM-02). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_036_c0"
+  },
+  {
+    "document_id": "ops_037",
+    "title": "Fraud Scorer: release checklist",
+    "text": "# Fraud Scorer: release checklist This operational note covers the release checklist for Fraud Scorer (SVC-013), owned by Risk and Trust (TEAM-06). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_037_c0"
+  },
+  {
+    "document_id": "ops_038",
+    "title": "Returns Portal: rollback procedure",
+    "text": "# Returns Portal: rollback procedure This operational note covers the rollback procedure for Returns Portal (SVC-014), owned by Supply Systems (TEAM-04). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_038_c0"
+  },
+  {
+    "document_id": "ops_039",
+    "title": "Analytics Collector: on-call handoff",
+    "text": "# Analytics Collector: on-call handoff This operational note covers the on-call handoff for Analytics Collector (SVC-015), owned by Customer Communications (TEAM-05). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_039_c0"
+  },
+  {
+    "document_id": "ops_040",
+    "title": "Media Processor: SLO and alert thresholds",
+    "text": "# Media Processor: SLO and alert thresholds This operational note covers the SLO and alert thresholds for Media Processor (SVC-016), owned by Shopping Experience (TEAM-03). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_040_c0"
+  },
+  {
+    "document_id": "ops_041",
+    "title": "API Edge: dependency change policy",
+    "text": "# API Edge: dependency change policy This operational note covers the dependency change policy for API Edge (SVC-017), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_041_c0"
+  },
+  {
+    "document_id": "ops_042",
+    "title": "Feature Flagger: incident communication",
+    "text": "# Feature Flagger: incident communication This operational note covers the incident communication for Feature Flagger (SVC-018), owned by Platform Identity (TEAM-01). The service target is 99.9 percent monthly availability. Alert when the five-minute error rate exceeds 2 percent or p95 latency exceeds 800 milliseconds for ten minutes. During a release, deploy to 10 percent of traffic, observe for fifteen minutes, then progress to 50 and 100 percent only if error rate and latency remain within thresholds. Roll back when the error rate doubles from baseline or a critical dependency fails. Document the change, approver, deployment identifier and rollback outcome. Dependencies must be healthy before rollout.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "ops_042_c0"
+  },
+  {
+    "document_id": "runbook_svc_001",
+    "title": "Runbook: Identity Gateway",
+    "text": "# Runbook: Identity Gateway Service ID: SVC-001. Owner: Platform Identity (TEAM-01). Purpose: operate Identity Gateway safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-001 and the affected dependency owner. For a severity-1 incident, page Platform Identity, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_001_c0"
+  },
+  {
+    "document_id": "runbook_svc_002",
+    "title": "Runbook: Payment Orchestrator",
+    "text": "# Runbook: Payment Orchestrator Service ID: SVC-002. Owner: Commerce Core (TEAM-02). Purpose: operate Payment Orchestrator safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-002 and the affected dependency owner. For a severity-1 incident, page Commerce Core, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_002_c0"
+  },
+  {
+    "document_id": "runbook_svc_003",
+    "title": "Runbook: Order Manager",
+    "text": "# Runbook: Order Manager Service ID: SVC-003. Owner: Commerce Core (TEAM-02). Purpose: operate Order Manager safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-003 and the affected dependency owner. For a severity-1 incident, page Commerce Core, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_003_c0"
+  },
+  {
+    "document_id": "runbook_svc_004",
+    "title": "Runbook: Cart Service",
+    "text": "# Runbook: Cart Service Service ID: SVC-004. Owner: Shopping Experience (TEAM-03). Purpose: operate Cart Service safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-004 and the affected dependency owner. For a severity-1 incident, page Shopping Experience, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_004_c0"
+  },
+  {
+    "document_id": "runbook_svc_005",
+    "title": "Runbook: Catalog API",
+    "text": "# Runbook: Catalog API Service ID: SVC-005. Owner: Shopping Experience (TEAM-03). Purpose: operate Catalog API safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-005 and the affected dependency owner. For a severity-1 incident, page Shopping Experience, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_005_c0"
+  },
+  {
+    "document_id": "runbook_svc_006",
+    "title": "Runbook: Inventory Ledger",
+    "text": "# Runbook: Inventory Ledger Service ID: SVC-006. Owner: Supply Systems (TEAM-04). Purpose: operate Inventory Ledger safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-006 and the affected dependency owner. For a severity-1 incident, page Supply Systems, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_006_c0"
+  },
+  {
+    "document_id": "runbook_svc_007",
+    "title": "Runbook: Shipping Coordinator",
+    "text": "# Runbook: Shipping Coordinator Service ID: SVC-007. Owner: Supply Systems (TEAM-04). Purpose: operate Shipping Coordinator safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-007 and the affected dependency owner. For a severity-1 incident, page Supply Systems, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_007_c0"
+  },
+  {
+    "document_id": "runbook_svc_008",
+    "title": "Runbook: Notification Hub",
+    "text": "# Runbook: Notification Hub Service ID: SVC-008. Owner: Customer Communications (TEAM-05). Purpose: operate Notification Hub safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-008 and the affected dependency owner. For a severity-1 incident, page Customer Communications, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_008_c0"
+  },
+  {
+    "document_id": "runbook_svc_009",
+    "title": "Runbook: Customer Profile",
+    "text": "# Runbook: Customer Profile Service ID: SVC-009. Owner: Platform Identity (TEAM-01). Purpose: operate Customer Profile safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-009 and the affected dependency owner. For a severity-1 incident, page Platform Identity, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_009_c0"
+  },
+  {
+    "document_id": "runbook_svc_010",
+    "title": "Runbook: Search Gateway",
+    "text": "# Runbook: Search Gateway Service ID: SVC-010. Owner: Shopping Experience (TEAM-03). Purpose: operate Search Gateway safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-010 and the affected dependency owner. For a severity-1 incident, page Shopping Experience, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_010_c0"
+  },
+  {
+    "document_id": "runbook_svc_011",
+    "title": "Runbook: Pricing Engine",
+    "text": "# Runbook: Pricing Engine Service ID: SVC-011. Owner: Commerce Core (TEAM-02). Purpose: operate Pricing Engine safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-011 and the affected dependency owner. For a severity-1 incident, page Commerce Core, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_011_c0"
+  },
+  {
+    "document_id": "runbook_svc_012",
+    "title": "Runbook: Tax Calculator",
+    "text": "# Runbook: Tax Calculator Service ID: SVC-012. Owner: Commerce Core (TEAM-02). Purpose: operate Tax Calculator safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-012 and the affected dependency owner. For a severity-1 incident, page Commerce Core, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_012_c0"
+  },
+  {
+    "document_id": "runbook_svc_013",
+    "title": "Runbook: Fraud Scorer",
+    "text": "# Runbook: Fraud Scorer Service ID: SVC-013. Owner: Risk and Trust (TEAM-06). Purpose: operate Fraud Scorer safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-013 and the affected dependency owner. For a severity-1 incident, page Risk and Trust, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_013_c0"
+  },
+  {
+    "document_id": "runbook_svc_014",
+    "title": "Runbook: Returns Portal",
+    "text": "# Runbook: Returns Portal Service ID: SVC-014. Owner: Supply Systems (TEAM-04). Purpose: operate Returns Portal safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-014 and the affected dependency owner. For a severity-1 incident, page Supply Systems, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_014_c0"
+  },
+  {
+    "document_id": "runbook_svc_015",
+    "title": "Runbook: Analytics Collector",
+    "text": "# Runbook: Analytics Collector Service ID: SVC-015. Owner: Customer Communications (TEAM-05). Purpose: operate Analytics Collector safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-015 and the affected dependency owner. For a severity-1 incident, page Customer Communications, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_015_c0"
+  },
+  {
+    "document_id": "runbook_svc_016",
+    "title": "Runbook: Media Processor",
+    "text": "# Runbook: Media Processor Service ID: SVC-016. Owner: Shopping Experience (TEAM-03). Purpose: operate Media Processor safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-016 and the affected dependency owner. For a severity-1 incident, page Shopping Experience, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_016_c0"
+  },
+  {
+    "document_id": "runbook_svc_017",
+    "title": "Runbook: API Edge",
+    "text": "# Runbook: API Edge Service ID: SVC-017. Owner: Platform Identity (TEAM-01). Purpose: operate API Edge safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-017 and the affected dependency owner. For a severity-1 incident, page Platform Identity, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_017_c0"
+  },
+  {
+    "document_id": "runbook_svc_018",
+    "title": "Runbook: Feature Flagger",
+    "text": "# Runbook: Feature Flagger Service ID: SVC-018. Owner: Platform Identity (TEAM-01). Purpose: operate Feature Flagger safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-018 and the affected dependency owner. For a severity-1 incident, page Platform Identity, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_018_c0"
+  },
+  {
+    "document_id": "runbook_svc_019",
+    "title": "Runbook: Email Dispatcher",
+    "text": "# Runbook: Email Dispatcher Service ID: SVC-019. Owner: Customer Communications (TEAM-05). Purpose: operate Email Dispatcher safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-019 and the affected dependency owner. For a severity-1 incident, page Customer Communications, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_019_c0"
+  },
+  {
+    "document_id": "runbook_svc_020",
+    "title": "Runbook: Warehouse Adapter",
+    "text": "# Runbook: Warehouse Adapter Service ID: SVC-020. Owner: Supply Systems (TEAM-04). Purpose: operate Warehouse Adapter safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-020 and the affected dependency owner. For a severity-1 incident, page Supply Systems, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_020_c0"
+  },
+  {
+    "document_id": "runbook_svc_021",
+    "title": "Runbook: Subscription Manager",
+    "text": "# Runbook: Subscription Manager Service ID: SVC-021. Owner: Commerce Core (TEAM-02). Purpose: operate Subscription Manager safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-021 and the affected dependency owner. For a severity-1 incident, page Commerce Core, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_021_c0"
+  },
+  {
+    "document_id": "runbook_svc_022",
+    "title": "Runbook: Audit Stream",
+    "text": "# Runbook: Audit Stream Service ID: SVC-022. Owner: Risk and Trust (TEAM-06). Purpose: operate Audit Stream safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-022 and the affected dependency owner. For a severity-1 incident, page Risk and Trust, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_022_c0"
+  },
+  {
+    "document_id": "runbook_svc_023",
+    "title": "Runbook: Risk Rules",
+    "text": "# Runbook: Risk Rules Service ID: SVC-023. Owner: Risk and Trust (TEAM-06). Purpose: operate Risk Rules safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-023 and the affected dependency owner. For a severity-1 incident, page Risk and Trust, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_023_c0"
+  },
+  {
+    "document_id": "runbook_svc_024",
+    "title": "Runbook: Session Store",
+    "text": "# Runbook: Session Store Service ID: SVC-024. Owner: Platform Identity (TEAM-01). Purpose: operate Session Store safely. Before release, verify unit and integration tests, check dashboards for error rate and p95 latency, confirm rollback artifact and notify dependent service owners. If an upstream dependency is degraded, pause rollout and obtain approval from the owner of SVC-024 and the affected dependency owner. For a severity-1 incident, page Platform Identity, preserve trace IDs, and use the last known-good deployment for rollback. Never disable authentication, audit logging or fraud controls to restore availability. Record the decision and evidence in the incident timeline.",
+    "access": "engineer",
+    "source_type": "runbook",
+    "chunk_id": "runbook_svc_024_c0"
+  },
+  {
+    "document_id": "service_svc_001_catalog",
+    "title": "Service catalog: Identity Gateway",
+    "text": "# Service catalog: Identity Gateway Service ID: SVC-001. Service name: Identity Gateway. Owning team: Platform Identity (TEAM-01). Upstream dependencies: no declared upstream service dependencies. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_001_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_002_catalog",
+    "title": "Service catalog: Payment Orchestrator",
+    "text": "# Service catalog: Payment Orchestrator Service ID: SVC-002. Service name: Payment Orchestrator. Owning team: Commerce Core (TEAM-02). Upstream dependencies: SVC-001, SVC-013, SVC-012. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_002_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_003_catalog",
+    "title": "Service catalog: Order Manager",
+    "text": "# Service catalog: Order Manager Service ID: SVC-003. Service name: Order Manager. Owning team: Commerce Core (TEAM-02). Upstream dependencies: SVC-002, SVC-006, SVC-008. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_003_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_004_catalog",
+    "title": "Service catalog: Cart Service",
+    "text": "# Service catalog: Cart Service Service ID: SVC-004. Service name: Cart Service. Owning team: Shopping Experience (TEAM-03). Upstream dependencies: SVC-005, SVC-009. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_004_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_005_catalog",
+    "title": "Service catalog: Catalog API",
+    "text": "# Service catalog: Catalog API Service ID: SVC-005. Service name: Catalog API. Owning team: Shopping Experience (TEAM-03). Upstream dependencies: SVC-016. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_005_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_006_catalog",
+    "title": "Service catalog: Inventory Ledger",
+    "text": "# Service catalog: Inventory Ledger Service ID: SVC-006. Service name: Inventory Ledger. Owning team: Supply Systems (TEAM-04). Upstream dependencies: no declared upstream service dependencies. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_006_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_007_catalog",
+    "title": "Service catalog: Shipping Coordinator",
+    "text": "# Service catalog: Shipping Coordinator Service ID: SVC-007. Service name: Shipping Coordinator. Owning team: Supply Systems (TEAM-04). Upstream dependencies: SVC-006, SVC-008. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_007_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_008_catalog",
+    "title": "Service catalog: Notification Hub",
+    "text": "# Service catalog: Notification Hub Service ID: SVC-008. Service name: Notification Hub. Owning team: Customer Communications (TEAM-05). Upstream dependencies: no declared upstream service dependencies. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_008_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_009_catalog",
+    "title": "Service catalog: Customer Profile",
+    "text": "# Service catalog: Customer Profile Service ID: SVC-009. Service name: Customer Profile. Owning team: Platform Identity (TEAM-01). Upstream dependencies: SVC-001, SVC-024. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_009_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_010_catalog",
+    "title": "Service catalog: Search Gateway",
+    "text": "# Service catalog: Search Gateway Service ID: SVC-010. Service name: Search Gateway. Owning team: Shopping Experience (TEAM-03). Upstream dependencies: SVC-005. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_010_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_011_catalog",
+    "title": "Service catalog: Pricing Engine",
+    "text": "# Service catalog: Pricing Engine Service ID: SVC-011. Service name: Pricing Engine. Owning team: Commerce Core (TEAM-02). Upstream dependencies: SVC-012. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_011_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_012_catalog",
+    "title": "Service catalog: Tax Calculator",
+    "text": "# Service catalog: Tax Calculator Service ID: SVC-012. Service name: Tax Calculator. Owning team: Commerce Core (TEAM-02). Upstream dependencies: no declared upstream service dependencies. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_012_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_013_catalog",
+    "title": "Service catalog: Fraud Scorer",
+    "text": "# Service catalog: Fraud Scorer Service ID: SVC-013. Service name: Fraud Scorer. Owning team: Risk and Trust (TEAM-06). Upstream dependencies: SVC-023, SVC-001. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_013_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_014_catalog",
+    "title": "Service catalog: Returns Portal",
+    "text": "# Service catalog: Returns Portal Service ID: SVC-014. Service name: Returns Portal. Owning team: Supply Systems (TEAM-04). Upstream dependencies: SVC-003, SVC-007. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_014_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_015_catalog",
+    "title": "Service catalog: Analytics Collector",
+    "text": "# Service catalog: Analytics Collector Service ID: SVC-015. Service name: Analytics Collector. Owning team: Customer Communications (TEAM-05). Upstream dependencies: no declared upstream service dependencies. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_015_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_016_catalog",
+    "title": "Service catalog: Media Processor",
+    "text": "# Service catalog: Media Processor Service ID: SVC-016. Service name: Media Processor. Owning team: Shopping Experience (TEAM-03). Upstream dependencies: no declared upstream service dependencies. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_016_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_017_catalog",
+    "title": "Service catalog: API Edge",
+    "text": "# Service catalog: API Edge Service ID: SVC-017. Service name: API Edge. Owning team: Platform Identity (TEAM-01). Upstream dependencies: SVC-001, SVC-018. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_017_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_018_catalog",
+    "title": "Service catalog: Feature Flagger",
+    "text": "# Service catalog: Feature Flagger Service ID: SVC-018. Service name: Feature Flagger. Owning team: Platform Identity (TEAM-01). Upstream dependencies: no declared upstream service dependencies. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_018_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_019_catalog",
+    "title": "Service catalog: Email Dispatcher",
+    "text": "# Service catalog: Email Dispatcher Service ID: SVC-019. Service name: Email Dispatcher. Owning team: Customer Communications (TEAM-05). Upstream dependencies: SVC-008. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_019_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_020_catalog",
+    "title": "Service catalog: Warehouse Adapter",
+    "text": "# Service catalog: Warehouse Adapter Service ID: SVC-020. Service name: Warehouse Adapter. Owning team: Supply Systems (TEAM-04). Upstream dependencies: SVC-006. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_020_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_021_catalog",
+    "title": "Service catalog: Subscription Manager",
+    "text": "# Service catalog: Subscription Manager Service ID: SVC-021. Service name: Subscription Manager. Owning team: Commerce Core (TEAM-02). Upstream dependencies: SVC-002, SVC-009. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_021_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_022_catalog",
+    "title": "Service catalog: Audit Stream",
+    "text": "# Service catalog: Audit Stream Service ID: SVC-022. Service name: Audit Stream. Owning team: Risk and Trust (TEAM-06). Upstream dependencies: SVC-023. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_022_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_023_catalog",
+    "title": "Service catalog: Risk Rules",
+    "text": "# Service catalog: Risk Rules Service ID: SVC-023. Service name: Risk Rules. Owning team: Risk and Trust (TEAM-06). Upstream dependencies: SVC-022. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_023_catalog_c0"
+  },
+  {
+    "document_id": "service_svc_024_catalog",
+    "title": "Service catalog: Session Store",
+    "text": "# Service catalog: Session Store Service ID: SVC-024. Service name: Session Store. Owning team: Platform Identity (TEAM-01). Upstream dependencies: SVC-001. The service owner is the accountable team for operational readiness, release approval and incident coordination. Changes that alter API contracts require owner review and a linked change record. The service is part of the fictional AcmeCloud commerce platform.",
+    "access": "engineer",
+    "source_type": "catalog",
+    "chunk_id": "service_svc_024_catalog_c0"
+  }
+]

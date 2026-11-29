@@ -1,0 +1,25 @@
+service_id,service_name,team_id,team_name,depends_on,source_doc
+SVC-001,Identity Gateway,TEAM-01,Platform Identity,,service_svc_001_catalog
+SVC-002,Payment Orchestrator,TEAM-02,Commerce Core,SVC-001|SVC-013|SVC-012,service_svc_002_catalog
+SVC-003,Order Manager,TEAM-02,Commerce Core,SVC-002|SVC-006|SVC-008,service_svc_003_catalog
+SVC-004,Cart Service,TEAM-03,Shopping Experience,SVC-005|SVC-009,service_svc_004_catalog
+SVC-005,Catalog API,TEAM-03,Shopping Experience,SVC-016,service_svc_005_catalog
+SVC-006,Inventory Ledger,TEAM-04,Supply Systems,,service_svc_006_catalog
+SVC-007,Shipping Coordinator,TEAM-04,Supply Systems,SVC-006|SVC-008,service_svc_007_catalog
+SVC-008,Notification Hub,TEAM-05,Customer Communications,,service_svc_008_catalog
+SVC-009,Customer Profile,TEAM-01,Platform Identity,SVC-001|SVC-024,service_svc_009_catalog
+SVC-010,Search Gateway,TEAM-03,Shopping Experience,SVC-005,service_svc_010_catalog
+SVC-011,Pricing Engine,TEAM-02,Commerce Core,SVC-012,service_svc_011_catalog
+SVC-012,Tax Calculator,TEAM-02,Commerce Core,,service_svc_012_catalog
+SVC-013,Fraud Scorer,TEAM-06,Risk and Trust,SVC-023|SVC-001,service_svc_013_catalog
+SVC-014,Returns Portal,TEAM-04,Supply Systems,SVC-003|SVC-007,service_svc_014_catalog
+SVC-015,Analytics Collector,TEAM-05,Customer Communications,,service_svc_015_catalog
+SVC-016,Media Processor,TEAM-03,Shopping Experience,,service_svc_016_catalog
+SVC-017,API Edge,TEAM-01,Platform Identity,SVC-001|SVC-018,service_svc_017_catalog
+SVC-018,Feature Flagger,TEAM-01,Platform Identity,,service_svc_018_catalog
+SVC-019,Email Dispatcher,TEAM-05,Customer Communications,SVC-008,service_svc_019_catalog
+SVC-020,Warehouse Adapter,TEAM-04,Supply Systems,SVC-006,service_svc_020_catalog
+SVC-021,Subscription Manager,TEAM-02,Commerce Core,SVC-002|SVC-009,service_svc_021_catalog
+SVC-022,Audit Stream,TEAM-06,Risk and Trust,SVC-023,service_svc_022_catalog
+SVC-023,Risk Rules,TEAM-06,Risk and Trust,SVC-022,service_svc_023_catalog
+SVC-024,Session Store,TEAM-01,Platform Identity,SVC-001,service_svc_024_catalog

@@ -1,0 +1,317 @@
+{
+  "evaluation": "Phase 4",
+  "split": "held-out rows 31-60",
+  "total_questions": 30,
+  "answerable_questions": 22,
+  "unanswerable_questions": 8,
+  "embedding_backend": "tfidf-fallback",
+  "configuration": {
+    "top_k": 5,
+    "graph_expansion_during_ranking_comparison": false,
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "reranker_candidates": 20,
+    "reranker_enabled_for_current_runtime": true
+  },
+  "ranking_metrics": {
+    "bm25": {
+      "questions": 22,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr": 0.9432,
+      "ndcg_at_5": 0.9573,
+      "latency_ms": {
+        "mean": 2.035,
+        "p50": 1.446,
+        "p95": 3.777
+      },
+      "by_category": {
+        "incident": {
+          "questions": 12,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "multi_hop": {
+          "questions": 2,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 0.375,
+          "ndcg_at_5": 0.5308
+        },
+        "permission_restricted": {
+          "questions": 8,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0
+        }
+      },
+      "failures": []
+    },
+    "semantic": {
+      "questions": 22,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr": 0.9545,
+      "ndcg_at_5": 0.9664,
+      "latency_ms": {
+        "mean": 1.748,
+        "p50": 1.491,
+        "p95": 2.874
+      },
+      "by_category": {
+        "incident": {
+          "questions": 12,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "multi_hop": {
+          "questions": 2,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 0.5,
+          "ndcg_at_5": 0.6309
+        },
+        "permission_restricted": {
+          "questions": 8,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0
+        }
+      },
+      "failures": []
+    },
+    "hybrid_no_reranker": {
+      "questions": 22,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "mrr": 0.9356,
+      "ndcg_at_5": 0.9514,
+      "latency_ms": {
+        "mean": 3.07,
+        "p50": 2.507,
+        "p95": 5.149
+      },
+      "by_category": {
+        "incident": {
+          "questions": 12,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "multi_hop": {
+          "questions": 2,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 0.2917,
+          "ndcg_at_5": 0.4653
+        },
+        "permission_restricted": {
+          "questions": 8,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0
+        }
+      },
+      "failures": []
+    },
+    "hybrid_cross_encoder": {
+      "questions": 22,
+      "precision_at_5": 0.1818,
+      "recall_at_5": 0.9091,
+      "mrr": 0.9091,
+      "ndcg_at_5": 0.9091,
+      "latency_ms": {
+        "mean": 759.593,
+        "p50": 755.873,
+        "p95": 859.869
+      },
+      "by_category": {
+        "incident": {
+          "questions": 12,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0
+        },
+        "multi_hop": {
+          "questions": 2,
+          "precision_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "mrr": 0.0,
+          "ndcg_at_5": 0.0
+        },
+        "permission_restricted": {
+          "questions": 8,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0
+        }
+      },
+      "failures": [
+        {
+          "question_id": "multi_07",
+          "category": "multi_hop",
+          "expected_document_id": "service_svc_017_catalog",
+          "retrieved_document_ids": [
+            "incident_004",
+            "incident_007",
+            "incident_003",
+            "incident_005",
+            "incident_002"
+          ]
+        },
+        {
+          "question_id": "multi_08",
+          "category": "multi_hop",
+          "expected_document_id": "service_svc_021_catalog",
+          "retrieved_document_ids": [
+            "incident_003",
+            "incident_005",
+            "incident_001",
+            "incident_013",
+            "incident_007"
+          ]
+        }
+      ]
+    }
+  },
+  "unanswerable_detection": {
+    "passed": 8,
+    "total": 8,
+    "accuracy": 1.0,
+    "details": [
+      {
+        "question_id": "unknown_01",
+        "abstained": true,
+        "correct": true,
+        "citation_count": 0
+      },
+      {
+        "question_id": "unknown_02",
+        "abstained": true,
+        "correct": true,
+        "citation_count": 0
+      },
+      {
+        "question_id": "unknown_03",
+        "abstained": true,
+        "correct": true,
+        "citation_count": 0
+      },
+      {
+        "question_id": "unknown_04",
+        "abstained": true,
+        "correct": true,
+        "citation_count": 0
+      },
+      {
+        "question_id": "unknown_05",
+        "abstained": true,
+        "correct": true,
+        "citation_count": 0
+      },
+      {
+        "question_id": "unknown_06",
+        "abstained": true,
+        "correct": true,
+        "citation_count": 0
+      },
+      {
+        "question_id": "unknown_07",
+        "abstained": true,
+        "correct": true,
+        "citation_count": 0
+      },
+      {
+        "question_id": "unknown_08",
+        "abstained": true,
+        "correct": true,
+        "citation_count": 0
+      }
+    ]
+  },
+  "permission_control": {
+    "manager_retrieval": {
+      "passed": 8,
+      "total": 8
+    },
+    "engineer_access_isolation": {
+      "passed": 8,
+      "total": 8
+    },
+    "details": [
+      {
+        "question_id": "restricted_01",
+        "expected_document_id": "leadership_001",
+        "manager_retrieved_expected": true,
+        "engineer_blocked_expected": true,
+        "engineer_manager_document_leak": []
+      },
+      {
+        "question_id": "restricted_02",
+        "expected_document_id": "leadership_002",
+        "manager_retrieved_expected": true,
+        "engineer_blocked_expected": true,
+        "engineer_manager_document_leak": []
+      },
+      {
+        "question_id": "restricted_03",
+        "expected_document_id": "leadership_003",
+        "manager_retrieved_expected": true,
+        "engineer_blocked_expected": true,
+        "engineer_manager_document_leak": []
+      },
+      {
+        "question_id": "restricted_04",
+        "expected_document_id": "leadership_004",
+        "manager_retrieved_expected": true,
+        "engineer_blocked_expected": true,
+        "engineer_manager_document_leak": []
+      },
+      {
+        "question_id": "restricted_05",
+        "expected_document_id": "leadership_005",
+        "manager_retrieved_expected": true,
+        "engineer_blocked_expected": true,
+        "engineer_manager_document_leak": []
+      },
+      {
+        "question_id": "restricted_06",
+        "expected_document_id": "leadership_006",
+        "manager_retrieved_expected": true,
+        "engineer_blocked_expected": true,
+        "engineer_manager_document_leak": []
+      },
+      {
+        "question_id": "restricted_07",
+        "expected_document_id": "leadership_007",
+        "manager_retrieved_expected": true,
+        "engineer_blocked_expected": true,
+        "engineer_manager_document_leak": []
+      },
+      {
+        "question_id": "restricted_08",
+        "expected_document_id": "leadership_008",
+        "manager_retrieved_expected": true,
+        "engineer_blocked_expected": true,
+        "engineer_manager_document_leak": []
+      }
+    ]
+  },
+  "limitations": [
+    "This is a small synthetic benchmark, not a production guarantee.",
+    "Each answerable question has one expected document ID.",
+    "Multi-hop questions may require multiple relevant documents; the current CSV has only one gold document ID per question.",
+    "Ranking metrics use document-level deduplication.",
+    "Graph expansion is disabled during the four-way ranking comparison.",
+    "Latency measurements are local runtime measurements and may vary by hardware."
+  ]
+}

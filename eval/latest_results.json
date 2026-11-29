@@ -1,0 +1,25 @@
+{
+  "split": "held-out rows 31-60",
+  "embedding_backend": "tfidf-fallback",
+  "metrics": {
+    "bm25": {
+      "recall_at_5": 1.0,
+      "mrr": 0.9432,
+      "answerable": 22,
+      "unanswerable": 8
+    },
+    "semantic": {
+      "recall_at_5": 1.0,
+      "mrr": 0.9545,
+      "answerable": 22,
+      "unanswerable": 8
+    },
+    "hybrid": {
+      "recall_at_5": 1.0,
+      "mrr": 0.9356,
+      "answerable": 22,
+      "unanswerable": 8
+    }
+  },
+  "note": "Small synthetic benchmark. These metrics are descriptive; inspect failure cases and do not treat them as production guarantees."
+}

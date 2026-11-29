@@ -1,0 +1,61 @@
+question_id,question,expected_document_id,category,role
+single_01,Who owns service SVC-001?,service_svc_001_catalog,single_hop,engineer
+single_02,Who owns service SVC-002?,service_svc_002_catalog,single_hop,engineer
+single_03,Who owns service SVC-003?,service_svc_003_catalog,single_hop,engineer
+single_04,Who owns service SVC-004?,service_svc_004_catalog,single_hop,engineer
+single_05,Who owns service SVC-005?,service_svc_005_catalog,single_hop,engineer
+single_06,Who owns service SVC-006?,service_svc_006_catalog,single_hop,engineer
+single_07,Who owns service SVC-007?,service_svc_007_catalog,single_hop,engineer
+single_08,Who owns service SVC-008?,service_svc_008_catalog,single_hop,engineer
+single_09,Who owns service SVC-009?,service_svc_009_catalog,single_hop,engineer
+single_10,Who owns service SVC-010?,service_svc_010_catalog,single_hop,engineer
+single_11,Who owns service SVC-011?,service_svc_011_catalog,single_hop,engineer
+single_12,Who owns service SVC-012?,service_svc_012_catalog,single_hop,engineer
+single_13,Who owns service SVC-013?,service_svc_013_catalog,single_hop,engineer
+single_14,Who owns service SVC-014?,service_svc_014_catalog,single_hop,engineer
+single_15,Who owns service SVC-015?,service_svc_015_catalog,single_hop,engineer
+single_16,Who owns service SVC-016?,service_svc_016_catalog,single_hop,engineer
+single_17,Who owns service SVC-017?,service_svc_017_catalog,single_hop,engineer
+single_18,Who owns service SVC-018?,service_svc_018_catalog,single_hop,engineer
+single_19,Who owns service SVC-019?,service_svc_019_catalog,single_hop,engineer
+single_20,Who owns service SVC-020?,service_svc_020_catalog,single_hop,engineer
+single_21,Who owns service SVC-021?,service_svc_021_catalog,single_hop,engineer
+single_22,Who owns service SVC-022?,service_svc_022_catalog,single_hop,engineer
+single_23,Who owns service SVC-023?,service_svc_023_catalog,single_hop,engineer
+single_24,Who owns service SVC-024?,service_svc_024_catalog,single_hop,engineer
+multi_01,"If SVC-002 is affected, which dependency owner should be coordinated with?",service_svc_002_catalog,multi_hop,engineer
+multi_02,"If SVC-003 is affected, which dependency owner should be coordinated with?",service_svc_003_catalog,multi_hop,engineer
+multi_03,"If SVC-013 is affected, which dependency owner should be coordinated with?",service_svc_013_catalog,multi_hop,engineer
+multi_04,"If SVC-007 is affected, which dependency owner should be coordinated with?",service_svc_007_catalog,multi_hop,engineer
+multi_05,"If SVC-009 is affected, which dependency owner should be coordinated with?",service_svc_009_catalog,multi_hop,engineer
+multi_06,"If SVC-010 is affected, which dependency owner should be coordinated with?",service_svc_010_catalog,multi_hop,engineer
+multi_07,"If SVC-017 is affected, which dependency owner should be coordinated with?",service_svc_017_catalog,multi_hop,engineer
+multi_08,"If SVC-021 is affected, which dependency owner should be coordinated with?",service_svc_021_catalog,multi_hop,engineer
+incident_01,What response is required for incident INC-1001?,incident_001,incident,engineer
+incident_02,What response is required for incident INC-1002?,incident_002,incident,engineer
+incident_03,What response is required for incident INC-1003?,incident_003,incident,engineer
+incident_04,What response is required for incident INC-1004?,incident_004,incident,engineer
+incident_05,What response is required for incident INC-1005?,incident_005,incident,engineer
+incident_06,What response is required for incident INC-1006?,incident_006,incident,engineer
+incident_07,What response is required for incident INC-1007?,incident_007,incident,engineer
+incident_08,What response is required for incident INC-1008?,incident_008,incident,engineer
+incident_09,What response is required for incident INC-1009?,incident_009,incident,engineer
+incident_10,What response is required for incident INC-1010?,incident_010,incident,engineer
+incident_11,What response is required for incident INC-1011?,incident_011,incident,engineer
+incident_12,What response is required for incident INC-1012?,incident_012,incident,engineer
+restricted_01,What does leadership policy note 01 require for release exceptions?,leadership_001,permission_restricted,manager
+restricted_02,What does leadership policy note 02 require for release exceptions?,leadership_002,permission_restricted,manager
+restricted_03,What does leadership policy note 03 require for release exceptions?,leadership_003,permission_restricted,manager
+restricted_04,What does leadership policy note 04 require for release exceptions?,leadership_004,permission_restricted,manager
+restricted_05,What does leadership policy note 05 require for release exceptions?,leadership_005,permission_restricted,manager
+restricted_06,What does leadership policy note 06 require for release exceptions?,leadership_006,permission_restricted,manager
+restricted_07,What does leadership policy note 07 require for release exceptions?,leadership_007,permission_restricted,manager
+restricted_08,What does leadership policy note 08 require for release exceptions?,leadership_008,permission_restricted,manager
+unknown_01,What is the office cafeteria menu for building 1?,,unanswerable,engineer
+unknown_02,What is the office cafeteria menu for building 2?,,unanswerable,engineer
+unknown_03,What is the office cafeteria menu for building 3?,,unanswerable,engineer
+unknown_04,What is the office cafeteria menu for building 4?,,unanswerable,engineer
+unknown_05,What is the office cafeteria menu for building 5?,,unanswerable,engineer
+unknown_06,What is the office cafeteria menu for building 6?,,unanswerable,engineer
+unknown_07,What is the office cafeteria menu for building 7?,,unanswerable,engineer
+unknown_08,What is the office cafeteria menu for building 8?,,unanswerable,engineer
