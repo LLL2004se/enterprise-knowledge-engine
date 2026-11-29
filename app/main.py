@@ -22,12 +22,9 @@ logger = logging.getLogger("enterprise_knowledge_engine")
 
 app = FastAPI(
     title="Enterprise Knowledge Intelligence Engine",
-    version="1.0.0",
-    description="Access-aware hybrid GraphRAG knowledge assistant",
-    docs_url=None,
-    redoc_url=None,
-    openapi_url=None,
-
+    docs_url="/docs",
+    redoc_url="/redoc",
+    openapi_url="/openapi.json",
 )
 
 @app.middleware("http")
