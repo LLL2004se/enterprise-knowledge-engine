@@ -22,6 +22,31 @@ The Enterprise Knowledge Intelligence Engine demonstrates how enterprise knowled
 
 The high-level request flow is:
 
+
+```mermaid
+flowchart TD
+    A[User] --> B[FastAPI Application]
+    B --> C[API Key Authentication]
+    C --> D[Role-Based Access Control]
+    D --> E[Query Processing]
+
+    E --> F[BM25 Retrieval]
+    E --> G[TF-IDF Retrieval]
+    E --> H[Knowledge Graph Retrieval]
+
+    F --> I[Hybrid Retrieval]
+    G --> I
+    H --> I
+
+    I --> J[Access Control Filtering]
+    J --> K[Context Selection]
+    K --> L[Answer Generation]
+    L --> M[Answer and Citations]
+
+    N[Evaluation Pipeline] --> O[Retrieval Metrics]
+```
+
+
 ```text
                  User
                   |
