@@ -1,3 +1,4 @@
+
 name: Python Tests
 
 on:
@@ -26,3 +27,9 @@ jobs:
 
       - name: Run tests
         run: python -m pytest -q
+
+      - name: Install pip-audit
+        run: python -m pip install pip-audit
+
+      - name: Audit dependencies
+        run: pip-audit -r requirements.txt
