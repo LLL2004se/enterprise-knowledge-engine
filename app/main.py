@@ -1,6 +1,8 @@
 
 import secrets
 import os
+import logging
+import time
 from pathlib import Path
 
 from fastapi import FastAPI, Depends, HTTPException, Security
@@ -10,6 +12,13 @@ from fastapi.staticfiles import StaticFiles
 from app.schemas import QueryRequest, QueryResponse, HealthResponse
 from app.retrieval import KnowledgeEngine
 
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+)
+
+logger = logging.getLogger("enterprise_knowledge_engine")
+
 
 app = FastAPI(
     title="Enterprise Knowledge Intelligence Engine",
@@ -18,7 +27,37 @@ app = FastAPI(
     docs_url=None,
     redoc_url=None,
     openapi_url=None,
+
 )
+
+@app.middleware("http")
+async def request_logging_middleware(request, call_next):
+    start_time = time.perf_counter()
+
+    try:
+        response = await call_next(request)
+        duration_ms = (time.perf_counter() - start_time) * 1000
+
+        logger.info(
+            "method=%s path=%s status=%s duration_ms=%.2f",
+            request.method,
+            request.url.path,
+            response.status_code,
+            duration_ms,
+        )
+
+        return response
+
+    except Exception:
+        duration_ms = (time.perf_counter() - start_time) * 1000
+
+        logger.exception(
+            "method=%s path=%s status=500 duration_ms=%.2f",
+            request.method,
+            request.url.path,
+            duration_ms,
+        )
+        raise
 
 engine = KnowledgeEngine()
 
