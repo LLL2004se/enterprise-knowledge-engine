@@ -22,6 +22,7 @@ class QueryResponse(BaseModel):
     trace_id: str
     retrieval_diagnostics: list[dict] = Field(default_factory=list)
     graph_evidence: list[dict] = Field(default_factory=list)
+    query_latency_ms: float = 0.0
 
 class HealthResponse(BaseModel):
     status: str

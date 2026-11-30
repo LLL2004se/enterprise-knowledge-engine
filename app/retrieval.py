@@ -1,4 +1,5 @@
 """Persistent semantic + BM25 hybrid retrieval with access-aware graph expansion."""
+import time
 import hashlib, json, re, uuid
 from collections import defaultdict
 from pathlib import Path
@@ -275,14 +276,21 @@ class KnowledgeEngine:
 
     def query(self, question: str, role: str = "engineer", top_k: int = 5, use_graph: bool = True) -> dict[str, Any]:
         trace_id = str(uuid.uuid4())
+        query_start = time.perf_counter()
+        
+        def get_query_latency_ms():
+            return round(
+                (time.perf_counter() - query_start) * 1000,
+                2,
+            )
         chunks, path, mode, diagnostics = self._rank(question, role, use_graph, top_k, "hybrid")
         if not chunks:
-            return {"answer": "I could not find sufficient authorized evidence to answer this question.", "citations": [], "relationship_path": [], "abstained": True, "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics}
+            return {"answer": "I could not find sufficient authorized evidence to answer this question.", "citations": [], "relationship_path": [], "abstained": True, "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics, "query_latency_ms": get_query_latency_ms()}
         stop = {"what", "is", "the", "for", "a", "an", "of", "to", "in", "on", "which", "who", "does", "do", "if", "and", "or", "must", "should", "can", "i", "we", "it"}
         q_terms = set(tokenize(question)) - stop
         best = max((len(q_terms & (set(tokenize(c["text"])) - stop)) for c in chunks), default=0)
         if best < 2:
-            return {"answer": "I could not find sufficient evidence in the authorized knowledge base. Please rephrase or provide a relevant service or incident ID.", "citations": [], "relationship_path": path, "abstained": True, "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics}
+            return {"answer": "I could not find sufficient evidence in the authorized knowledge base. Please rephrase or provide a relevant service or incident ID.", "citations": [], "relationship_path": path, "abstained": True, "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics, "query_latency_ms": get_query_latency_ms()}
         citations = [{"document_id": c["document_id"], "title": c["title"], "chunk_id": c["chunk_id"],
                       "excerpt": c["text"][:420], "provenance": c.get("source_type", "document")} for c in chunks]
         graph_evidence = []
@@ -307,8 +315,8 @@ class KnowledgeEngine:
                 if selected: snippets.append(f"{selected[0]} [{c['document_id']}]")
             answer = ("I found the following evidence. " + " ".join(snippets)) if snippets else "I found related records, but they do not establish a complete answer. Please review the cited evidence."
         return {"answer": answer, "citations": citations, "relationship_path": path, "abstained": False,
-                "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics, "graph_evidence": graph_evidence}
-
+                "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics, "graph_evidence": graph_evidence,
+                "query_latency_ms": get_query_latency_ms()}
     def stats(self):
         return {"documents": len({c["document_id"] for c in self.chunks}), "chunks": len(self.chunks),
             "graph_nodes": self.graph.number_of_nodes(), "graph_edges": self.graph.number_of_edges(),

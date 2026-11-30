@@ -3,6 +3,7 @@ import secrets
 import os
 import logging
 import time
+import json
 from pathlib import Path
 
 from fastapi import FastAPI, Depends, HTTPException, Security
@@ -17,10 +18,33 @@ from starlette.requests import Request
 from app.schemas import QueryRequest, QueryResponse, HealthResponse
 from app.retrieval import KnowledgeEngine
 
+class JsonFormatter(logging.Formatter):
+    def format(self, record):
+        log_data = {
+            "timestamp": self.formatTime(
+                record,
+                datefmt="%Y-%m-%dT%H:%M:%S",
+            ),
+            "level": record.levelname,
+            "logger": record.name,
+            "message": record.getMessage(),
+        }
+
+        if record.exc_info:
+            log_data["exception"] = self.formatException(
+                record.exc_info
+            )
+
+        return json.dumps(log_data)
+
+
 logging.basicConfig(
     level=logging.INFO,
-    format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
+    format="%(message)s",
 )
+
+for handler in logging.getLogger().handlers:
+    handler.setFormatter(JsonFormatter())
 
 logger = logging.getLogger("enterprise_knowledge_engine")
 
@@ -43,13 +67,17 @@ app.add_exception_handler(
 @app.middleware("http")
 async def request_logging_middleware(request, call_next):
     start_time = time.perf_counter()
+    request_id = secrets.token_hex(8)
 
     try:
         response = await call_next(request)
         duration_ms = (time.perf_counter() - start_time) * 1000
 
+        response.headers["X-Request-ID"] = request_id
+
         logger.info(
-            "method=%s path=%s status=%s duration_ms=%.2f",
+            "request_id=%s method=%s path=%s status=%s duration_ms=%.2f",
+            request_id,
             request.method,
             request.url.path,
             response.status_code,
@@ -62,13 +90,14 @@ async def request_logging_middleware(request, call_next):
         duration_ms = (time.perf_counter() - start_time) * 1000
 
         logger.exception(
-            "method=%s path=%s status=500 duration_ms=%.2f",
+            "request_id=%s method=%s path=%s status=500 duration_ms=%.2f",
+            request_id,
             request.method,
             request.url.path,
             duration_ms,
         )
         raise
-
+    
 engine = KnowledgeEngine()
 
 app.mount(
