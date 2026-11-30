@@ -153,6 +153,18 @@ def demo_query(request: Request, query_request: QueryRequest):
         query_request.use_graph,
     )
 
+@app.get("/demo/metrics")
+@limiter.limit("10/minute")
+def demo_metrics(request: Request):
+    monitoring = engine.stats()["monitoring"]
+
+    return {
+        "total_queries": monitoring["total_queries"],
+        "successful_answers": monitoring["successful_answers"],
+        "abstained_queries": monitoring["abstained_queries"],
+        "average_query_latency_ms": monitoring["average_query_latency_ms"],
+        "abstention_rate_percent": monitoring["abstention_rate_percent"],
+    }
 
 @app.get("/stats")
 def stats(
