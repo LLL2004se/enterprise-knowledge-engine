@@ -48,6 +48,14 @@ class KnowledgeEngine:
     if RERANKER_ENABLED
     else None
 )
+            # Runtime retrieval monitoring metrics
+        self.metrics = {
+            "total_queries": 0,
+            "successful_answers": 0,
+            "abstained_queries": 0,
+            "graph_queries": 0,
+            "total_query_latency_ms": 0.0,
+        }
         self._build_indexes()
 
     def _corpus_fingerprint(self, texts: list[str]) -> str:
@@ -283,14 +291,50 @@ class KnowledgeEngine:
                 (time.perf_counter() - query_start) * 1000,
                 2,
             )
+
+        def record_query_metrics(abstained):
+            latency = get_query_latency_ms()
+
+            self.metrics["total_queries"] += 1
+            self.metrics["total_query_latency_ms"] += latency
+
+            if abstained:
+                self.metrics["abstained_queries"] += 1
+            else:
+                self.metrics["successful_answers"] += 1
+
+            if use_graph:
+                self.metrics["graph_queries"] += 1
+
+            return latency
         chunks, path, mode, diagnostics = self._rank(question, role, use_graph, top_k, "hybrid")
         if not chunks:
-            return {"answer": "I could not find sufficient authorized evidence to answer this question.", "citations": [], "relationship_path": [], "abstained": True, "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics, "query_latency_ms": get_query_latency_ms()}
+            latency = record_query_metrics(abstained=True)
+            return {
+                "answer": "I could not find sufficient authorized evidence to answer this question.",
+                "citations": [],
+                "relationship_path": [],
+                "abstained": True,
+                "retrieval_mode": mode,
+                "trace_id": trace_id,
+                "retrieval_diagnostics": diagnostics,
+                "query_latency_ms": latency,
+            }
         stop = {"what", "is", "the", "for", "a", "an", "of", "to", "in", "on", "which", "who", "does", "do", "if", "and", "or", "must", "should", "can", "i", "we", "it"}
         q_terms = set(tokenize(question)) - stop
         best = max((len(q_terms & (set(tokenize(c["text"])) - stop)) for c in chunks), default=0)
         if best < 2:
-            return {"answer": "I could not find sufficient evidence in the authorized knowledge base. Please rephrase or provide a relevant service or incident ID.", "citations": [], "relationship_path": path, "abstained": True, "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics, "query_latency_ms": get_query_latency_ms()}
+            latency = record_query_metrics(abstained=True)
+            return {
+                "answer": "I could not find sufficient evidence in the authorized knowledge base. Please rephrase or provide a relevant service or incident ID.",
+                "citations": [],
+                "relationship_path": path,
+                "abstained": True,
+                "retrieval_mode": mode,
+                "trace_id": trace_id,
+                "retrieval_diagnostics": diagnostics,
+                "query_latency_ms": latency,
+            }
         citations = [{"document_id": c["document_id"], "title": c["title"], "chunk_id": c["chunk_id"],
                       "excerpt": c["text"][:420], "provenance": c.get("source_type", "document")} for c in chunks]
         graph_evidence = []
@@ -314,11 +358,43 @@ class KnowledgeEngine:
                 selected = [s for s in sentences if set(tokenize(question)) & set(tokenize(s))]
                 if selected: snippets.append(f"{selected[0]} [{c['document_id']}]")
             answer = ("I found the following evidence. " + " ".join(snippets)) if snippets else "I found related records, but they do not establish a complete answer. Please review the cited evidence."
-        return {"answer": answer, "citations": citations, "relationship_path": path, "abstained": False,
-                "retrieval_mode": mode, "trace_id": trace_id, "retrieval_diagnostics": diagnostics, "graph_evidence": graph_evidence,
-                "query_latency_ms": get_query_latency_ms()}
+        latency = record_query_metrics(abstained=False)
+
+        return {
+            "answer": answer,
+            "citations": citations,
+            "relationship_path": path,
+            "abstained": False,
+            "retrieval_mode": mode,
+            "trace_id": trace_id,
+            "retrieval_diagnostics": diagnostics,
+            "graph_evidence": graph_evidence,
+            "query_latency_ms": latency,
+        }
     def stats(self):
-        return {"documents": len({c["document_id"] for c in self.chunks}), "chunks": len(self.chunks),
-            "graph_nodes": self.graph.number_of_nodes(), "graph_edges": self.graph.number_of_edges(),
-            "embedding_backend": self.embedding_backend, "embedding_index": self.embedding_index,
-            "retrieval": "semantic/TF-IDF + BM25 + RRF + bounded multi-hop GraphRAG with provenance"}
+        total = self.metrics["total_queries"]
+
+        average_latency = (
+            round(self.metrics["total_query_latency_ms"] / total, 2)
+            if total else 0.0
+        )
+
+        abstention_rate = (
+            round(self.metrics["abstained_queries"] / total * 100, 2)
+            if total else 0.0
+        )
+
+        return {
+            "documents": len({c["document_id"] for c in self.chunks}),
+            "chunks": len(self.chunks),
+            "graph_nodes": self.graph.number_of_nodes(),
+            "graph_edges": self.graph.number_of_edges(),
+            "embedding_backend": self.embedding_backend,
+            "embedding_index": self.embedding_index,
+            "retrieval": "semantic/TF-IDF + BM25 + RRF + bounded multi-hop GraphRAG with provenance",
+            "monitoring": {
+                **self.metrics,
+                "average_query_latency_ms": average_latency,
+                "abstention_rate_percent": abstention_rate,
+            },
+        }
