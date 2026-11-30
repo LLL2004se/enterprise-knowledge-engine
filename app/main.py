@@ -6,8 +6,13 @@ import time
 from pathlib import Path
 
 from fastapi import FastAPI, Depends, HTTPException, Security
+from fastapi.responses import FileResponse
 from fastapi.security import APIKeyHeader
 from fastapi.staticfiles import StaticFiles
+from slowapi import Limiter, _rate_limit_exceeded_handler
+from slowapi.errors import RateLimitExceeded
+from slowapi.util import get_remote_address
+from starlette.requests import Request
 
 from app.schemas import QueryRequest, QueryResponse, HealthResponse
 from app.retrieval import KnowledgeEngine
@@ -25,6 +30,14 @@ app = FastAPI(
     docs_url="/docs",
     redoc_url="/redoc",
     openapi_url="/openapi.json",
+)
+
+limiter = Limiter(key_func=get_remote_address)
+
+app.state.limiter = limiter
+app.add_exception_handler(
+    RateLimitExceeded,
+    _rate_limit_exceeded_handler,
 )
 
 @app.middleware("http")
@@ -101,6 +114,16 @@ def query(
         request.use_graph,
     )
 
+@app.post("/demo/query", response_model=QueryResponse)
+@limiter.limit("10/minute")
+def demo_query(request: Request, query_request: QueryRequest):
+    return engine.query(
+        query_request.question,
+        "engineer",
+        min(query_request.top_k, 5),
+        query_request.use_graph,
+    )
+
 
 @app.get("/stats")
 def stats(
@@ -110,8 +133,6 @@ def stats(
 
 @app.get("/")
 def root():
-    return {
-        "name": "Enterprise Knowledge Intelligence Engine",
-        "docs": "/docs",
-        "health": "/health",
-    }
+    return FileResponse(
+        Path(__file__).resolve().parents[1] / "static" / "index.html"
+    )
