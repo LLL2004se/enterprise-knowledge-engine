@@ -167,11 +167,11 @@ enterprise-knowledge-engine/
 ### Step 1: Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/LLL2004se/enterprise-knowledge-engine.git
 cd enterprise-knowledge-engine
 ```
 
-Replace the placeholder with the actual repository URL after publishing.
+
 
 ### Step 2: Create a virtual environment
 
@@ -238,11 +238,13 @@ uvicorn app.main:app --host 127.0.0.1 --port 8000
 
 The application should be available at:
 
-- Browser interface: `http://127.0.0.1:8000/static/index.html`
+- Browser interface: `http://127.0.0.1:8000/`
 - Health: `http://127.0.0.1:8000/health`
-- Statistics: `http://127.0.0.1:8000/stats`
+- Statistics (API key required): `http://127.0.0.1:8000/stats`
+- Swagger UI: `http://127.0.0.1:8000/docs`
+- ReDoc: `http://127.0.0.1:8000/redoc`
+- OpenAPI schema: `http://127.0.0.1:8000/openapi.json`
 
-Swagger, ReDoc, and the OpenAPI schema are disabled in the current hardened configuration.
 
 ## 6. API Authentication
 
@@ -257,7 +259,7 @@ The application recognizes two roles:
 
 The authenticated role is derived from the API key, not from the request body.
 
-This prevents a user with an engineer key from obtaining manager access simply by changing the `role` field.
+Clients cannot choose their access role in the request body. The server derives the effective role from the authenticated API key.
 
 ### Query endpoint
 
@@ -280,7 +282,6 @@ $headers = @{
 
 $body = @{
     question = "What services are available?"
-    role = "engineer"
     top_k = 5
     use_graph = $true
 } | ConvertTo-Json
@@ -300,23 +301,28 @@ Replace the example key with the engineer key stored locally in `.env`. Never pa
 | Field | Validation |
 |---|---|
 | question | 5–1200 characters, non-whitespace |
-| role | engineer or manager; defaults to engineer |
 | top_k | Integer from 1 to 10; defaults to 5 |
 | use_graph | Boolean; defaults to true |
 
-Although `role` is accepted by the request schema, the authenticated API-key role determines the effective access level.
+
+
 
 ### Other endpoints
 
-| Endpoint | Authentication |
-|---|---|
-| `GET /` | Public |
-| `GET /health` | Public |
-| `GET /stats` | Public |
-| `POST /query` | API key required |
-| `/static/*` | Public static interface |
+| Endpoint | Authentication | Purpose |
+|---|---|---|
+| `GET /` | Public | Web interface |
+| `GET /health` | Public | Health status |
+| `GET /docs` | Public | Swagger UI |
+| `GET /redoc` | Public | ReDoc |
+| `GET /openapi.json` | Public | OpenAPI schema |
+| `POST /query` | API key required | Authenticated knowledge query |
+| `POST /demo/query` | Public, rate-limited | Engineer-role demo query |
+| `GET /demo/metrics` | Public, rate-limited | Aggregate monitoring metrics |
+| `GET /stats` | API key required | Detailed statistics |
+| `/static/*` | Public | Static frontend assets |
 
-Documentation endpoints `/docs`, `/redoc`, and `/openapi.json` are disabled.
+The demo endpoints use a fixed engineer role and do not grant manager access.
 
 ## 7. Docker Deployment
 
@@ -439,34 +445,36 @@ eval/phase4_results.json
 ## 10. Phase 5: Security and Production-Readiness Hardening
 
 The project includes several security and deployment improvements:
-
-- API-key authentication.
-- Separate engineer and manager credentials.
-- Role derivation from authenticated credentials.
+- API-key authentication with separate engineer and manager credentials.
+- Role derivation from authenticated API keys.
 - Constant-time API-key comparison using `secrets.compare_digest`.
 - Request validation using Pydantic.
-- Disabled interactive API documentation endpoints.
+- Rate limiting on public demo endpoints.
+- Request tracing with unique request IDs.
+- Structured JSON application logging.
+- Query latency and retrieval-quality monitoring.
+- Public Swagger UI, ReDoc, and OpenAPI documentation.
 - Non-root Docker execution.
 - `.env` exclusion through `.gitignore` and `.dockerignore`.
 - Container health checks.
-- Persistent data configuration.
+- GitHub Actions CI with automated tests, dependency auditing, and Docker image builds.
 
 ### Security limitations
 
-This project is a portfolio implementation and should not be described as fully production-ready.
+This is a portfolio-scale implementation, not a fully production-ready enterprise system.
 
-Further work would be needed before a real enterprise deployment, including:
+Further work before a real enterprise deployment includes:
 
-- Integration with an identity provider and centralized authorization.
+- Integration with an enterprise identity provider and centralized authorization.
+- Review and hardening of trusted proxy configuration.
 - TLS termination and secure network configuration.
-- API rate limiting and abuse protection.
-- Managed secret storage and key rotation.
+- Managed secret storage and API-key rotation.
+- Persistent monitoring and centralized log storage.
 - Persistent, scalable vector and graph databases.
-- Audit logging and monitoring.
-- Security testing and penetration testing.
+- Security testing and independent penetration testing.
 - Review of LLM provider data-handling policies if hosted models are enabled.
 
-The health, statistics, and static interface endpoints are public in the current implementation.
+The `/health`, `/demo/query`, `/demo/metrics`, documentation, and static interface endpoints are public. `/query` and `/stats` require API-key authentication. Demo endpoints have rate limits.
 
 ## 11. Running Tests
 
@@ -504,9 +512,11 @@ Potential next steps:
 - Evaluate Sentence Transformers embeddings against the TF-IDF fallback.
 - Improve multi-document and multi-hop answer evaluation.
 - Add LLM-based answer generation with stronger citation verification.
-- Add observability, structured audit logs, and tracing.
-- Add automated CI/CD and security scanning.
+- Introduce persistent monitoring and centralized observability.
+- Implement automated deployment after successful CI checks.
 - Expand the benchmark with larger and more realistic enterprise datasets.
+- Add enterprise identity-provider integration and API-key rotation.
+- Perform independent security and penetration testing.
 
 ## 14. Author
 
@@ -518,5 +528,5 @@ Built as an AI engineering portfolio project demonstrating retrieval systems, Gr
 
 ## 15 Application Screenshots
 
-Screenshots of the Enterprise Knowledge Intelligence Engine will be added here.
+The application interface is shown below.
 ![Application Interface](screenshots/project1.png)
